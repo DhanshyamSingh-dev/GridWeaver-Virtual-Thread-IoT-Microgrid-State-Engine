@@ -10,6 +10,9 @@ public class IoTDevice {
     private double powerGeneration;
     private String status;
 
+    // Connected Battery
+    private Battery battery;
+
     public IoTDevice() {
     }
 
@@ -71,5 +74,13 @@ public class IoTDevice {
 
     public void setStatus(String status) {
         this.status = status;
+    }
+
+    public Battery getBattery() {
+        return battery;
+    }
+
+    public void setBattery(Battery battery) {
+        this.battery = battery;
     }
 }
